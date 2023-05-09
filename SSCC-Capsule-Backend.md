@@ -1,1 +1,7 @@
-Welcome to the capsule-back wiki!
+SSCC Capsule 프로젝트의 백엔드 wiki입니다.
+
+1. 소개 : 서비스에 대한 소개
+2. 기능 : 서비스에 존재하는 기능
+3. 사용자 매뉴얼 : 사용자가 서비스를 이용할 때 참고할 매뉴얼
+4. 개발자 매뉴얼 : 개발자가 프로젝트에 참여할 때 참고할 매뉴얼
+5. Contributor : 현재의 contributor
